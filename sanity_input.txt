@@ -1,0 +1,6 @@
+show_vruntime = 1
+num_process = 2
+sched_latency = 48
+min_granularity = 6
+burst_time = 60 30
+nice_value = -5 0

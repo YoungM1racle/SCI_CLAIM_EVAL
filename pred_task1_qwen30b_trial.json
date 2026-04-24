@@ -1,0 +1,17 @@
+[
+  {
+    "claim_id": "val_tab_0001",
+    "pred_label": "Supported",
+    "score": null
+  },
+  {
+    "claim_id": "val_tab_0002",
+    "pred_label": "Supported",
+    "score": null
+  },
+  {
+    "claim_id": "val_tab_0004",
+    "pred_label": "Supported",
+    "score": null
+  }
+]
